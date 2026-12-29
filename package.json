@@ -7,6 +7,7 @@
     "dev": "next dev --port 3100",
     "start": "next start --port 3100",
     "types:check": "fumadocs-mdx && next typegen && tsc --noEmit",
+    "typecheck": "tsc --noEmit",
     "prepare": "husky",
     "postinstall": "fumadocs-mdx",
     "lint": "biome check .",
