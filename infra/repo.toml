@@ -4,12 +4,12 @@
 #
 # Kind `node-app` (Next.js with pnpm) is defined in quirq-ai/recipes and listed in
 # quirq-ai/infra-config config/kinds.toml: `pnpm install --frozen-lockfile`, `pnpm run build`
-# (fumadocs on Next.js), and, as there is no `typecheck` script and no tests, `tsc --noEmit` as the
+# (fumadocs on Next.js), and, as there are no tests, `pnpm typecheck` (`tsc --noEmit`) as the
 # test. Every page is a source, so srcs is everything. The builders that run this are generated
 # from quirq-ai/infra-config once docs is listed there (V1-CFG-05).
 #
 # The node pin is the one quirq-ai/toolchains promoted (promoted.toml, node 24.21.0 revision 1),
-# as in innernet and wiki: `source` names the OCI image manifest and `digest` the layer in it. The
+# as in innernet: `source` names the OCI image manifest and `digest` the layer in it. The
 # toolchain bundles pnpm 11.28.2. Only linux-x86_64 is built so far. The toolchain roller
 # (quirq-ai/rollers) moves this pin; do not edit it by hand.
 #
